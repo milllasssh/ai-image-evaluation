@@ -1,0 +1,110 @@
+
+<View>
+  <Header value="AI Image Evaluation - Architecture and Interiors" size="2"/>
+  <Text name="version" value="Annotation Interface v0.2 | Pilot Dataset"/>
+
+  <Header value="Instructions"/>
+  <Text name="instructions" value="Compare the image with the source prompt. Evaluate prompt adherence and visual quality independently. Annotate only observable visual defects. Do not penalize uncertain or hidden details. Provide evidence-based feedback."/>
+
+  <Header value="Source Prompt"/>
+  <Text name="prompt" value="$prompt"/>
+
+  <Header value="1. Visual Artifact Detection" size="2"/>
+  <Text name="bbox_instructions" value="Select the most appropriate defect category and draw a tight bounding box around the affected area. Do not annotate prompt mismatches as visual artifacts. If a defect cannot be confirmed, describe the uncertainty in the feedback."/>
+
+  <RectangleLabels name="defects" toName="image" opacity="0.2" strokeWidth="2" canRotate="false">
+    <Label value="Geometry Error" background="#E53935"/>
+    <Label value="Perspective Error" background="#8E24AA"/>
+    <Label value="Material Artifact" background="#FB8C00"/>
+    <Label value="Lighting Inconsistency" background="#FDD835"/>
+    <Label value="Reflection Error" background="#039BE5"/>
+    <Label value="Object Fusion" background="#D81B60"/>
+    <Label value="Floating Object" background="#43A047"/>
+    <Label value="Structural Error" background="#6D4C41"/>
+    <Label value="Duplicated Object" background="#00897B"/>
+    <Label value="Other Artifact" background="#757575"/>
+  </RectangleLabels>
+
+  <Image name="image" value="$image" zoom="true" maxWidth="1200px"/>
+
+  <Header value="2. Visual Defect Severity" size="2"/>
+  <Text name="severity_guide" value="Assess only confirmed visual defects. Exclude prompt mismatches. Base the severity on the most significant visible defect."/>
+
+  <Choices name="defect_status" toName="image" choice="single-radio" required="true">
+    <Choice value="No visible defects"/>
+    <Choice value="Minor defects"/>
+    <Choice value="Major defects"/>
+    <Choice value="Critical defects"/>
+  </Choices>
+
+  <Header value="3. Prompt Mismatch Classification" size="2"/>
+  <Text name="mismatch_guide" value="Identify requirements from the source prompt that were not fulfilled. Select all applicable categories."/>
+
+  <Choices name="prompt_match_status" toName="image" choice="single-radio" required="true">
+    <Choice value="No prompt mismatch"/>
+    <Choice value="Prompt mismatch detected"/>
+  </Choices>
+
+  <Choices name="prompt_mismatches" toName="image" choice="multiple" required="true" visibleWhen="choice-selected" whenTagName="prompt_match_status" whenChoiceValue="Prompt mismatch detected">
+    <Choice value="Incorrect Object Count"/>
+    <Choice value="Incorrect Object Type"/>
+    <Choice value="Incorrect Material"/>
+    <Choice value="Incorrect Shape"/>
+    <Choice value="Incorrect Lighting"/>
+    <Choice value="Missing Object"/>
+    <Choice value="Incorrect Style"/>
+    <Choice value="Incorrect Layout"/>
+    <Choice value="Incorrect Color"/>
+    <Choice value="Incorrect Camera or Viewpoint"/>
+    <Choice value="Other Mismatch"/>
+  </Choices>
+
+  <Header value="4. Quality Assessment" size="2"/>
+  <Text name="rating_guide" value="1 = Unacceptable | 2 = Poor | 3 = Acceptable | 4 = Good | 5 = Excellent. Evaluate each criterion independently and justify every reduced score."/>
+
+  <Header value="4.1 Prompt Adherence"/>
+  <Text name="guide_prompt" value="Does the image fulfill the explicit requirements for objects, quantity, shape, materials, color, lighting, style, layout and viewpoint? Evaluate compliance with the prompt rather than visual attractiveness."/>
+  <Rating name="prompt_score" toName="image" maxRating="5" required="true"/>
+
+  <Header value="4.2 Geometry Accuracy"/>
+  <Text name="guide_geometry" value="Are individual objects and architectural elements geometrically coherent, with plausible shapes, proportions, connections and construction? Do not penalize a realistic object solely because its design differs from the prompt."/>
+  <Rating name="geometry_score" toName="image" maxRating="5" required="true"/>
+
+  <Header value="4.3 Spatial Consistency"/>
+  <Text name="guide_spatial" value="Are perspective, relative scale, depth, object placement and spatial relationships physically plausible? Focus on relationships between objects and their surrounding environment."/>
+  <Rating name="spatial_score" toName="image" maxRating="5" required="true"/>
+
+  <Header value="4.4 Lighting Realism"/>
+  <Text name="guide_lighting" value="Are illumination, light direction, shadows and reflections physically plausible and internally consistent? Evaluate the realism of the existing lighting, not whether it matches the requested lighting conditions."/>
+  <Rating name="lighting_score" toName="image" maxRating="5" required="true"/>
+
+  <Header value="4.5 Material Realism"/>
+  <Text name="guide_material" value="Are the depicted materials visually convincing, with realistic textures, surface properties, texture scale, roughness and reflectivity? Do not reduce this score solely because a material differs from the source prompt."/>
+  <Rating name="material_score" toName="image" maxRating="5" required="true"/>
+
+  <Header value="4.6 Visual Integrity"/>
+  <Text name="guide_integrity" value="Is the image free from unintended object fusion, accidental duplication, unexplained fragments, corrupted details and other generative artifacts? Reduce this score when a defect affects visual integrity, not automatically for every geometry or prompt error."/>
+  <Rating name="integrity_score" toName="image" maxRating="5" required="true"/>
+
+  <Header value="4.7 Composition Quality"/>
+  <Text name="guide_composition" value="Is the composition balanced, coherent and visually readable? Assess framing, visual hierarchy, focal points, negative space and overall presentation. Avoid scoring based solely on personal style preferences."/>
+  <Rating name="composition_score" toName="image" maxRating="5" required="true"/>
+
+  <Header value="5. Overall Decision" size="2"/>
+  <Text name="decision_guide" value="Consider both prompt adherence and visual quality. Pass: main requirements are fulfilled and no substantial defects remain. Needs Improvement: the image is usable as a starting point but requires corrections. Fail: substantial mismatches or critical defects make the image unsuitable for the intended purpose."/>
+
+  <Choices name="decision" toName="image" choice="single-radio" required="true">
+    <Choice value="Pass"/>
+    <Choice value="Needs Improvement"/>
+    <Choice value="Fail"/>
+  </Choices>
+
+  <Header value="6. Evaluation Feedback" size="2"/>
+
+  <Text name="feedback_guide" value="Write objective feedback in English using the structure below. Explain reduced scores with specific observations. Distinguish confirmed defects from uncertain details."/>
+
+  <Text name="feedback_structure" value="1. Strengths | 2. Prompt mismatches | 3. Visual defects and uncertainties | 4. Overall decision and required improvements."/>
+
+  <TextArea name="feedback" toName="image" rows="8" editable="true" maxSubmissions="1" required="true" placeholder="Strengths: ... Prompt mismatches: ... Visual defects and uncertainties: ... Overall decision: ..."/>
+
+</View>

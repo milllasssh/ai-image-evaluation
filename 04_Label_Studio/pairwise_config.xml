@@ -1,0 +1,51 @@
+<View>
+  <Header value="Pairwise Preference Evaluation" size="2" />
+  <Text name="pair" value="$pair_id" />
+  <Header value="Source Prompt" />
+  <Text name="prompt" value="$prompt" />
+  <Header value="Compare the two images" />
+  <View style="display: flex; gap: 16px;">
+    <View style="width: 50%; min-width: 0;">
+      <Header value="Image A" />
+      <Image name="image_a" value="$image_a" zoom="true" />
+    </View>
+    <View style="width: 50%; min-width: 0;">
+      <Header value="Image B" />
+      <Image name="image_b" value="$image_b" zoom="true" />
+    </View>
+  </View>
+  <Header value="Best Prompt Adherence" />
+  <Choices name="adherence" toName="pair" choice="single" required="true" showInLine="true">
+    <Choice value="Image A" />
+    <Choice value="Image B" />
+    <Choice value="Tie" />
+  </Choices>
+  <Header value="Best Technical Quality" />
+  <Choices name="technical" toName="pair" choice="single" required="true" showInLine="true">
+    <Choice value="Image A" />
+    <Choice value="Image B" />
+    <Choice value="Tie" />
+  </Choices>
+  <Header value="Best Composition" />
+  <Choices name="composition" toName="pair" choice="single" required="true" showInLine="true">
+    <Choice value="Image A" />
+    <Choice value="Image B" />
+    <Choice value="Tie" />
+  </Choices>
+  <Header value="Overall Preference" />
+  <Choices name="preference" toName="pair" choice="single" required="true" showInLine="true">
+    <Choice value="Image A" />
+    <Choice value="Image B" />
+    <Choice value="Tie" />
+  </Choices>
+  <Header value="Preference Strength" />
+  <Choices name="strength" toName="pair" choice="single" required="true">
+    <Choice value="No preference" />
+    <Choice value="Slight preference" />
+    <Choice value="Moderate preference" />
+    <Choice value="Strong preference" />
+  </Choices>
+  <Header value="Preference Explanation" />
+  <Text name="guide" value="Explain the overall preference using specific prompt requirements and visible evidence. Use No preference when Overall Preference is Tie." />
+  <TextArea name="explanation" toName="pair" required="true" rows="5" editable="true" maxSubmissions="1" />
+</View>

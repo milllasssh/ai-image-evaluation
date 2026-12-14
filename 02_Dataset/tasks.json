@@ -1,0 +1,92 @@
+[
+  {
+    "data": {
+      "image_id": "IMG_001",
+      "image": "/data/local-files/?d=01_Source_Images/IMG_001.png",
+      "prompt_id": "P001",
+      "prompt": "Photorealistic contemporary living room with exactly one curved cream sofa, two identical walnut armchairs, one round travertine coffee table, floor-to-ceiling windows and soft natural daylight. Eye-level architectural photography, realistic proportions and physically accurate shadows.",
+      "category": "Living Room"
+    }
+  },
+  {
+    "data": {
+      "image_id": "IMG_002",
+      "image": "/data/local-files/?d=01_Source_Images/IMG_002.png",
+      "prompt_id": "P001",
+      "prompt": "Photorealistic contemporary living room with exactly one curved cream sofa, two identical walnut armchairs, one round travertine coffee table, floor-to-ceiling windows and soft natural daylight. Eye-level architectural photography, realistic proportions and physically accurate shadows.",
+      "category": "Living Room"
+    }
+  },
+  {
+    "data": {
+      "image_id": "IMG_003",
+      "image": "/data/local-files/?d=01_Source_Images/IMG_003.png",
+      "prompt_id": "P002",
+      "prompt": "Photorealistic modern kitchen with a rectangular white marble island, exactly three identical wooden bar stools, two pendant lights centered above the island, one integrated oven, a brass faucet and symmetrical oak cabinetry. Realistic material textures and natural daylight.",
+      "category": "Kitchen"
+    }
+  },
+  {
+    "data": {
+      "image_id": "IMG_004",
+      "image": "/data/local-files/?d=01_Source_Images/IMG_004.png",
+      "prompt_id": "P002",
+      "prompt": "Photorealistic modern kitchen with a rectangular white marble island, exactly three identical wooden bar stools, two pendant lights centered above the island, one integrated oven, a brass faucet and symmetrical oak cabinetry. Realistic material textures and natural daylight.",
+      "category": "Kitchen"
+    }
+  },
+  {
+    "data": {
+      "image_id": "IMG_005",
+      "image": "/data/local-files/?d=01_Source_Images/IMG_005.png",
+      "prompt_id": "P003",
+      "prompt": "Photorealistic contemporary bedroom with one king-size upholstered bed, two identical bedside tables, two matching pendant lamps positioned symmetrically on each side of the bed, realistic linen bedding and natural oak flooring. Front-facing architectural composition with soft daylight.",
+      "category": "Bedroom"
+    }
+  },
+  {
+    "data": {
+      "image_id": "IMG_006",
+      "image": "/data/local-files/?d=01_Source_Images/IMG_006.png",
+      "prompt_id": "P003",
+      "prompt": "Photorealistic contemporary bedroom with one king-size upholstered bed, two identical bedside tables, two matching pendant lamps positioned symmetrically on each side of the bed, realistic linen bedding and natural oak flooring. Front-facing architectural composition with soft daylight.",
+      "category": "Bedroom"
+    }
+  },
+  {
+    "data": {
+      "image_id": "IMG_007",
+      "image": "/data/local-files/?d=01_Source_Images/IMG_007.png",
+      "prompt_id": "P004",
+      "prompt": "Photorealistic minimalist bathroom with a double vanity, exactly two identical sinks, two brushed brass faucets, one large rectangular mirror accurately reflecting the opposite wall, a glass shower enclosure and natural travertine surfaces. Physically realistic reflections and lighting.",
+      "category": "Bathroom"
+    }
+  },
+  {
+    "data": {
+      "image_id": "IMG_008",
+      "image": "/data/local-files/?d=01_Source_Images/IMG_008.png",
+      "prompt_id": "P004",
+      "prompt": "Photorealistic minimalist bathroom with a double vanity, exactly two identical sinks, two brushed brass faucets, one large rectangular mirror accurately reflecting the opposite wall, a glass shower enclosure and natural travertine surfaces. Physically realistic reflections and lighting.",
+      "category": "Bathroom"
+    }
+  },
+  {
+    "data": {
+      "image_id": "IMG_009",
+      "image": "/data/local-files/?d=01_Source_Images/IMG_009.png",
+      "prompt_id": "P005",
+      "prompt": "Photorealistic two-story contemporary villa with exposed concrete volumes, four large rectangular upper-floor windows, one cantilevered balcony with a continuous glass railing, a clearly visible entrance door and a landscaped Mediterranean garden. Straight architectural lines, realistic perspective and consistent afternoon shadows.",
+      "category": "Exterior"
+    }
+  },
+  {
+    "data": {
+      "image_id": "IMG_010",
+      "image": "/data/local-files/?d=01_Source_Images/IMG_010.png",
+      "prompt_id": "P005",
+      "prompt": "Photorealistic two-story contemporary villa with exposed concrete volumes, four large rectangular upper-floor windows, one cantilevered balcony with a continuous glass railing, a clearly visible entrance door and a landscaped Mediterranean garden. Straight architectural lines, realistic perspective and consistent afternoon shadows.",
+      "category": "Exterior"
+    }
+  }
+]

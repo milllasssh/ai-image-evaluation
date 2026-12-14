@@ -1,0 +1,101 @@
+"annotation_id","annotator","category","composition_score","created_at","decision","defect_status","defects","feedback","geometry_score","id","image","image_id","integrity_score","lead_time","lighting_score","material_score","prompt","prompt_id","prompt_match_status","prompt_mismatches","prompt_score","spatial_score","updated_at"
+1,"1","Living Room","[{""rating"":4}]","2026-12-02T15:15:04.995775Z","Needs Improvement","No visible defects","","1. Strengths
+The image demonstrates realistic material textures, coherent spatial relationships, and physically plausible lighting. The furniture arrangement is balanced and visually readable.
+
+2. Prompt mismatches
+The requested walnut armchairs have been replaced with fully upholstered armchairs, resulting in a different furniture design. The round coffee table appears to be wooden instead of travertine. The sofa lacks the requested curved shape. The lighting is more directional and contrast-rich than the requested soft natural daylight.
+
+3. Visual defects and uncertainties
+The mounting structure of the light fixture on the right side is unclear. However, the available visual evidence is insufficient to confirm a geometry defect. No other obvious visual artifacts were identified.
+
+4. Overall decision
+Needs Improvement. The image is visually convincing but requires corrections to the furniture design, materials, sofa shape, and lighting conditions to fully satisfy the source prompt.","[{""rating"":5}]",1,"/data/local-files/?d=01_Source_Images/IMG_001.png","IMG_001","[{""rating"":5}]",4852.467,"[{""rating"":5}]","[{""rating"":5}]","Photorealistic contemporary living room with exactly one curved cream sofa, two identical walnut armchairs, one round travertine coffee table, floor-to-ceiling windows and soft natural daylight. Eye-level architectural photography, realistic proportions and physically accurate shadows.","P001","Prompt mismatch detected","{""choices"":[""Incorrect Material"",""Incorrect Shape"",""Incorrect Lighting""]}","[{""rating"":3}]","[{""rating"":5}]","2026-12-08T18:11:34.062493Z"
+2,"1","Living Room","[{""rating"":4}]","2026-12-08T16:03:21.432846Z","Pass","No visible defects","","Strengths:
+The image demonstrates strong prompt adherence, realistic material textures, coherent spatial relationships, and soft natural daylight. The curved cream sofa, matching wooden armchairs, and round stone coffee table closely follow the requested furniture design.
+
+Prompt mismatches:
+The panoramic windows do not fully extend to the ceiling. However, this is a minor deviation from the source prompt.
+
+Visual defects and uncertainties:
+No confirmed visual artifacts were identified. The unusual floor lamp design may require closer inspection, but its visible structure remains physically plausible.
+
+Overall decision:
+Pass. The image fulfills the main requirements of the source prompt and demonstrates convincing architectural visualization quality without requiring substantial corrections.","[{""rating"":5}]",2,"/data/local-files/?d=01_Source_Images/IMG_002.png","IMG_002","[{""rating"":5}]",908.32,"[{""rating"":5}]","[{""rating"":5}]","Photorealistic contemporary living room with exactly one curved cream sofa, two identical walnut armchairs, one round travertine coffee table, floor-to-ceiling windows and soft natural daylight. Eye-level architectural photography, realistic proportions and physically accurate shadows.","P001","Prompt mismatch detected","Other Mismatch","[{""rating"":4}]","[{""rating"":5}]","2026-12-09T15:37:18.370721Z"
+3,"1","Kitchen","[{""rating"":5}]","2026-12-08T16:41:25.386642Z","Needs Improvement","Minor defects","[{""x"":28.85936784241869,""y"":48.940677966101696,""width"":13.307375171781949,""height"":8.262711864406782,""rotation"":0,""rectanglelabels"":[""Object Fusion""],""original_width"":1184,""original_height"":896}]","Strengths:
+The image demonstrates realistic marble and wood textures, natural daylight, correct furniture geometry, consistent perspective, and a well-balanced architectural composition.
+
+Prompt mismatches:
+The oak cabinetry lacks the requested symmetry in panel widths and vertical divisions. The presence of the integrated oven cannot be visually confirmed because the kitchen island obstructs the view.
+
+Visual defects and uncertainties:
+A localized visual artifact is present in the group of wooden cutting boards on the back countertop. The object boundaries appear distorted and partially merged, revealing a noticeable AI-generated artifact.
+
+Overall decision:
+Needs Improvement. Despite its high overall visual quality, the image requires localized correction of the cutting boards before it can be considered a professional, client-ready architectural visualization. The cabinetry symmetry should also be improved to fully satisfy the source prompt.","[{""rating"":5}]",3,"/data/local-files/?d=01_Source_Images/IMG_003.png","IMG_003","[{""rating"":4}]",1489.45,"[{""rating"":5}]","[{""rating"":5}]","Photorealistic modern kitchen with a rectangular white marble island, exactly three identical wooden bar stools, two pendant lights centered above the island, one integrated oven, a brass faucet and symmetrical oak cabinetry. Realistic material textures and natural daylight.","P002","Prompt mismatch detected","Other Mismatch","[{""rating"":4}]","[{""rating"":5}]","2026-12-09T15:41:53.828415Z"
+4,"1","Kitchen","[{""rating"":4}]","2026-12-08T16:54:58.111967Z","Needs Improvement","No visible defects","","Strengths:
+The image demonstrates high photorealistic quality, convincing marble and oak textures, physically plausible lighting, accurate furniture geometry, and consistent spatial relationships. All major requested objects are present, including the integrated oven, three matching wooden bar stools, two pendant lights, and a brass faucet.
+
+Prompt mismatches:
+The oak cabinetry does not fully follow the requested symmetrical arrangement.
+
+Visual defects and uncertainties:
+No confirmed generative artifacts were identified. The cabinetry on the left appears darker than the panels surrounding the integrated oven. However, this difference may be explained by lighting conditions, surface orientation, or natural wood variation.
+
+Overall decision:
+Needs Improvement. Although the image demonstrates high technical quality, the tight framing crops the lower parts of the bar stools and limits the architectural presentation of the space. A wider camera composition and improved cabinetry symmetry would make the image more suitable for professional client presentation.","[{""rating"":5}]",4,"/data/local-files/?d=01_Source_Images/IMG_004.png","IMG_004","[{""rating"":5}]",752.767,"[{""rating"":5}]","[{""rating"":5}]","Photorealistic modern kitchen with a rectangular white marble island, exactly three identical wooden bar stools, two pendant lights centered above the island, one integrated oven, a brass faucet and symmetrical oak cabinetry. Realistic material textures and natural daylight.","P002","Prompt mismatch detected","Other Mismatch","[{""rating"":4}]","[{""rating"":5}]","2026-12-08T16:54:58.111967Z"
+5,"1","Bedroom","[{""rating"":5}]","2026-12-08T17:30:03.938382Z","Needs Improvement","Minor defects","[{""x"":28.03278688524589,""y"":52.64051522248242,""width"":3.6065573770491772,""height"":6.4988290398126285,""rotation"":0,""rectanglelabels"":[""Other Artifact""],""original_width"":1184,""original_height"":896},{""x"":66.55737704918033,""y"":52.42388758782196,""width"":3.442622950819712,""height"":6.28220140515224,""rotation"":0,""rectanglelabels"":[""Other Artifact""],""original_width"":1184,""original_height"":896},{""x"":11.147540983606557,""y"":36.61007025761124,""width"":21.80327868852459,""height"":10.614754098360649,""rotation"":0,""rectanglelabels"":[""Lighting Inconsistency""],""original_width"":1184,""original_height"":896},{""x"":62.13114754098361,""y"":36.61007025761124,""width"":25.737704918032783,""height"":10.614754098360649,""rotation"":0,""rectanglelabels"":[""Lighting Inconsistency""],""original_width"":1184,""original_height"":896}]","Strengths:
+The image demonstrates strong prompt adherence, realistic material textures, accurate furniture geometry, and coherent spatial relationships. The symmetrical furniture arrangement, clear focal point, and effective use of negative space create a well-balanced frontal composition.
+
+Prompt mismatches:
+No confirmed prompt mismatches were identified.
+
+Visual defects and uncertainties:
+The artificial lighting appears slightly inconsistent. Noticeable upward light halos above both opaque, downward-facing pendant shades suggest potentially unrealistic light distribution.
+
+Two unexplained metallic handles are visible on both sides of the headboard, with no clearly identifiable functional purpose or associated cabinetry.
+
+Overall decision:
+Needs Improvement. Despite the high visual quality and strong prompt adherence, the artificial lighting distribution and unexplained metallic elements require further inspection and localized correction before final client presentation.","[{""rating"":5}]",5,"/data/local-files/?d=01_Source_Images/IMG_005.png","IMG_005","[{""rating"":4}]",2103.02,"[{""rating"":4}]","[{""rating"":5}]","Photorealistic contemporary bedroom with one king-size upholstered bed, two identical bedside tables, two matching pendant lamps positioned symmetrically on each side of the bed, realistic linen bedding and natural oak flooring. Front-facing architectural composition with soft daylight.","P003","No prompt mismatch","","[{""rating"":5}]","[{""rating"":5}]","2026-12-08T17:30:03.938382Z"
+6,"1","Bedroom","[{""rating"":3}]","2026-12-08T17:37:18.819876Z","Needs Improvement","No visible defects","","Strengths:
+The image demonstrates accurate furniture geometry, realistic material textures, consistent spatial relationships, and a symmetrical front-facing composition. The main requested furniture and lighting fixtures are present.
+
+Prompt mismatches:
+The lighting is excessively directional and contrast-rich, with pronounced shadows, rather than the requested soft natural daylight. The natural oak flooring cannot be clearly evaluated because most of the visible floor is covered by a rug.
+
+Visual defects and uncertainties:
+No confirmed generative artifacts were identified. However, several brightly illuminated areas appear overexposed, reducing the visibility of material and textile details.
+
+Composition:
+The excessively tight framing limits the architectural context and visual depth of the room. The lack of environmental detailing contributes to an unfinished appearance, making the image resemble a furniture product visualization rather than a complete architectural interior presentation.
+
+Overall decision:
+Needs Improvement. A wider camera composition, softer daylight, balanced exposure, and more developed environmental styling would improve the image and make it suitable for professional client presentation.","[{""rating"":5}]",6,"/data/local-files/?d=01_Source_Images/IMG_006.png","IMG_006","[{""rating"":5}]",358.097,"[{""rating"":5}]","[{""rating"":5}]","Photorealistic contemporary bedroom with one king-size upholstered bed, two identical bedside tables, two matching pendant lamps positioned symmetrically on each side of the bed, realistic linen bedding and natural oak flooring. Front-facing architectural composition with soft daylight.","P003","Prompt mismatch detected","Incorrect Lighting","[{""rating"":4}]","[{""rating"":5}]","2026-12-08T17:37:18.819876Z"
+7,"1","Bathroom","[{""rating"":5}]","2026-12-08T17:47:10.369821Z","Needs Improvement","Minor defects","[{""x"":30.148270181219104,""y"":54.42457048717344,""width"":9.555189456342667,""height"":7.401741586255596,""rotation"":0,""rectanglelabels"":[""Geometry Error""],""original_width"":1184,""original_height"":896},{""x"":61.77924217462931,""y"":55.07766533301953,""width"":8.566721581548599,""height"":6.530948458460806,""rotation"":0,""rectanglelabels"":[""Geometry Error""],""original_width"":1184,""original_height"":896},{""x"":16.309719934102134,""y"":35.0494233937397,""width"":7.248764415156514,""height"":8.70793127794775,""rotation"":0,""rectanglelabels"":[""Geometry Error""],""original_width"":1184,""original_height"":896}]","Strengths: The image presents a balanced architectural composition with realistic spatial proportions, convincing surface textures, and consistent natural lighting. The double vanity and glass shower enclosure are clearly represented.
+
+Prompt mismatches: The stone surfaces appear more similar to veined marble than natural travertine, although the exact material cannot be conclusively identified.
+
+Visual defects and uncertainties: Both wall-mounted faucets exhibit questionable geometric configurations and unclear component connections. The shower fixture visible in the mirror reflection also raises concerns regarding its construction, but the defect cannot be conclusively confirmed.
+
+Overall decision: Needs Improvement. The faucet geometry should be refined, and the stone material should be verified against the source prompt before final approval.","[{""rating"":4}]",7,"/data/local-files/?d=01_Source_Images/IMG_007.png","IMG_007","[{""rating"":4}]",558.6249999999999,"[{""rating"":5}]","[{""rating"":5}]","Photorealistic minimalist bathroom with a double vanity, exactly two identical sinks, two brushed brass faucets, one large rectangular mirror accurately reflecting the opposite wall, a glass shower enclosure and natural travertine surfaces. Physically realistic reflections and lighting.","P004","Prompt mismatch detected","Incorrect Material","[{""rating"":4}]","[{""rating"":5}]","2026-12-08T18:10:42.971927Z"
+8,"1","Bathroom","[{""rating"":4}]","2026-12-08T17:53:01.679171Z","Pass","No visible defects","","Strengths: The image demonstrates realistic material textures, accurate fixture geometry, consistent spatial relationships, and convincing lighting and reflections. The stone surfaces visually resemble natural travertine.
+
+Prompt mismatches: No significant prompt mismatches were identified.
+
+Visual defects and uncertainties: No confirmed generative artifacts or geometric inconsistencies were detected.
+
+Overall decision: Pass. The image meets the technical requirements of the prompt. However, the overly tight framing and partially cropped foreground sink limit spatial readability and overall architectural presentation. A wider camera angle would improve the composition.","[{""rating"":5}]",8,"/data/local-files/?d=01_Source_Images/IMG_008.png","IMG_008","[{""rating"":5}]",251.637,"[{""rating"":5}]","[{""rating"":5}]","Photorealistic minimalist bathroom with a double vanity, exactly two identical sinks, two brushed brass faucets, one large rectangular mirror accurately reflecting the opposite wall, a glass shower enclosure and natural travertine surfaces. Physically realistic reflections and lighting.","P004","No prompt mismatch","","[{""rating"":5}]","[{""rating"":5}]","2026-12-08T18:10:17.641501Z"
+9,"1","Exterior","[{""rating"":5}]","2026-12-08T18:03:55.560406Z","Fail","Minor defects","[{""x"":27.182866556836892,""y"":74.23511414450456,""width"":4.777594728171326,""height"":6.966345022358202,""rotation"":0,""rectanglelabels"":[""Other Artifact""],""original_width"":1184,""original_height"":896},{""x"":25.041186161449737,""y"":60.95551894563418,""width"":40.691927512355804,""height"":20.463638503177233,""rotation"":0,""rectanglelabels"":[""Structural Error""],""original_width"":1184,""original_height"":896}]","Strengths: The image demonstrates convincing concrete and glass materials, realistic architectural perspective, consistent afternoon lighting, and a well-balanced composition.
+
+Prompt mismatches: The villa has three visible stories instead of two, three distinct upper-floor window openings instead of four, and two balcony levels instead of one. A clearly identifiable entrance door is missing. The Mediterranean character of the landscaping is not clearly established.
+
+Visual defects and uncertainties: The ground-floor bedroom appears directly exposed to the outdoor environment without a clearly visible glazing or sliding door system. A small ambiguous decorative object on the left side of the terrace requires further inspection.
+
+Overall decision: Fail. Despite strong visual presentation, multiple fundamental architectural requirements are not fulfilled. Substantial architectural revisions are required to achieve compliance with the source prompt.","[{""rating"":5}]",9,"/data/local-files/?d=01_Source_Images/IMG_009.png","IMG_009","[{""rating"":4}]",685.7620000000001,"[{""rating"":5}]","[{""rating"":5}]","Photorealistic two-story contemporary villa with exposed concrete volumes, four large rectangular upper-floor windows, one cantilevered balcony with a continuous glass railing, a clearly visible entrance door and a landscaped Mediterranean garden. Straight architectural lines, realistic perspective and consistent afternoon shadows.","P005","Prompt mismatch detected","{""choices"":[""Incorrect Object Count"",""Missing Object"",""Other Mismatch""]}","[{""rating"":2}]","[{""rating"":4}]","2026-12-08T18:09:54.861707Z"
+10,"1","Exterior","[{""rating"":5}]","2026-12-08T18:08:17.688710Z","Pass","No visible defects","","Strengths: The image demonstrates accurate architectural geometry, realistic concrete and glass materials, consistent afternoon lighting, and balanced composition. The Mediterranean-style landscaping supports the architectural concept.
+
+Prompt mismatches: No prompt mismatches were identified. The villa includes two stories, four rectangular upper-floor window openings, one cantilevered balcony with a continuous glass railing, and a clearly visible entrance door.
+
+Visual defects and uncertainties: No confirmed visual artifacts, geometric distortions, or spatial inconsistencies were detected.
+
+Overall decision: Pass. The image successfully fulfills the source prompt and demonstrates high visual and architectural quality. No mandatory corrections are required.
+","[{""rating"":5}]",10,"/data/local-files/?d=01_Source_Images/IMG_010.png","IMG_010","[{""rating"":5}]",236.08800000000002,"[{""rating"":5}]","[{""rating"":5}]","Photorealistic two-story contemporary villa with exposed concrete volumes, four large rectangular upper-floor windows, one cantilevered balcony with a continuous glass railing, a clearly visible entrance door and a landscaped Mediterranean garden. Straight architectural lines, realistic perspective and consistent afternoon shadows.","P005","No prompt mismatch","","[{""rating"":5}]","[{""rating"":5}]","2026-12-08T18:09:48.636633Z"
